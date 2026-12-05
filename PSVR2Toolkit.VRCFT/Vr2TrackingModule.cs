@@ -1,14 +1,13 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using System.Threading;
 using Microsoft.Extensions.Logging;
 using VRCFaceTracking;
 using VRCFaceTracking.Core.Library;
 using VRCFT_Vector2 = VRCFaceTracking.Core.Types.Vector2;
 
 namespace PSVR2Toolkit.VRCFT {
-    public unsafe class Psvr2TrackingModule : ExtTrackingModule {
+    public unsafe class Vr2TrackingModule : ExtTrackingModule {
 
         private bool m_eyeAvailable = false;
 
